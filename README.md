@@ -15,5 +15,11 @@
 - [Cover letter for freshers in India: format and example](https://ekam938179-create.github.io/careerkit/cover-letter-for-freshers-india.html)
 - [Resume writing service in India: what it costs](https://ekam938179-create.github.io/careerkit/resume-writing-service-india-price.html)
 
+- [Resume for 1 year experience in India: format and example](https://ekam938179-create.github.io/careerkit/resume-for-1-year-experience-india.html)
+- [Naukri profile headline examples and profile tips](https://ekam938179-create.github.io/careerkit/naukri-profile-headline-examples.html)
+- [Resume summary and objective examples for freshers in India](https://ekam938179-create.github.io/careerkit/resume-summary-examples-freshers-india.html)
+- [How to write a resume for campus placement](https://ekam938179-create.github.io/careerkit/campus-placement-resume-format.html)
+- [Resume format for B.Com and BBA freshers, with samples](https://ekam938179-create.github.io/careerkit/resume-format-bcom-bba-freshers.html)
+
 ## Policies
 - [Privacy](https://ekam938179-create.github.io/careerkit/privacy.html) | [Refund](https://ekam938179-create.github.io/careerkit/refund.html) | [Terms](https://ekam938179-create.github.io/careerkit/terms.html)
