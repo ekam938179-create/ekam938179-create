@@ -25,5 +25,9 @@
 - [Hobbies and interests for a fresher resume, with examples](https://ekam938179-create.github.io/careerkit/hobbies-and-interests-for-resume-freshers.html)
 - [Declaration for resume for freshers in India: format and examples](https://ekam938179-create.github.io/careerkit/declaration-for-resume-freshers-india.html)
 
+## Video editing
+- [Video editing service in India: Reels, Shorts, YouTube videos, motion graphics and 3D animations from Rs. 499](https://ekam938179-create.github.io/video-editing/)
+- [Video editing order form](https://ekam938179-create.github.io/video-editing/order.html)
+
 ## Policies
 - [Privacy](https://ekam938179-create.github.io/careerkit/privacy.html) | [Refund](https://ekam938179-create.github.io/careerkit/refund.html) | [Terms](https://ekam938179-create.github.io/careerkit/terms.html)
