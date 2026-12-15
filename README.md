@@ -22,6 +22,8 @@
 - [Resume format for B.Com and BBA freshers, with samples](https://ekam938179-create.github.io/careerkit/resume-format-bcom-bba-freshers.html)
 - [Career gap in resume: how to explain it in India](https://ekam938179-create.github.io/careerkit/career-gap-in-resume-india.html)
 - [Email to send resume to HR: subject line, format and samples](https://ekam938179-create.github.io/careerkit/email-to-send-resume-to-hr.html)
+- [Hobbies and interests for a fresher resume, with examples](https://ekam938179-create.github.io/careerkit/hobbies-and-interests-for-resume-freshers.html)
+- [Declaration for resume for freshers in India: format and examples](https://ekam938179-create.github.io/careerkit/declaration-for-resume-freshers-india.html)
 
 ## Policies
 - [Privacy](https://ekam938179-create.github.io/careerkit/privacy.html) | [Refund](https://ekam938179-create.github.io/careerkit/refund.html) | [Terms](https://ekam938179-create.github.io/careerkit/terms.html)
