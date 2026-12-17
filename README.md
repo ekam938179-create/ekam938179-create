@@ -24,6 +24,8 @@
 - [Email to send resume to HR: subject line, format and samples](https://ekam938179-create.github.io/careerkit/email-to-send-resume-to-hr.html)
 - [Hobbies and interests for a fresher resume, with examples](https://ekam938179-create.github.io/careerkit/hobbies-and-interests-for-resume-freshers.html)
 - [Declaration for resume for freshers in India: format and examples](https://ekam938179-create.github.io/careerkit/declaration-for-resume-freshers-india.html)
+- [How to add an internship to your resume as a fresher in India](https://ekam938179-create.github.io/careerkit/internship-in-resume-freshers-india.html)
+- [References on a resume in India: should you include them?](https://ekam938179-create.github.io/careerkit/references-on-resume-india.html)
 
 ## Video editing
 - [Video editing service in India: Reels, Shorts, YouTube videos, motion graphics and 3D animations from Rs. 499](https://ekam938179-create.github.io/video-editing/)
