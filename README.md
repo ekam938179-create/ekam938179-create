@@ -32,6 +32,8 @@
 - [Video editing order form](https://ekam938179-create.github.io/video-editing/order.html)
 - [Reel editing tips for Instagram Reels and YouTube Shorts](https://ekam938179-create.github.io/video-editing/reel-editing-tips-instagram-india.html)
 - [Video editing cost in India: what changes the price](https://ekam938179-create.github.io/video-editing/video-editing-cost-india.html)
+- [YouTube intro ideas for Indian creators](https://ekam938179-create.github.io/video-editing/youtube-intro-ideas-india.html)
+- [YouTube thumbnail tips for Indian creators](https://ekam938179-create.github.io/video-editing/youtube-thumbnail-tips-india.html)
 
 ## Policies
 - [Privacy](https://ekam938179-create.github.io/careerkit/privacy.html) | [Refund](https://ekam938179-create.github.io/careerkit/refund.html) | [Terms](https://ekam938179-create.github.io/careerkit/terms.html)
