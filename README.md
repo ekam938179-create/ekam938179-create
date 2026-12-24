@@ -26,6 +26,8 @@
 - [Declaration for resume for freshers in India: format and examples](https://ekam938179-create.github.io/careerkit/declaration-for-resume-freshers-india.html)
 - [How to add an internship to your resume as a fresher in India](https://ekam938179-create.github.io/careerkit/internship-in-resume-freshers-india.html)
 - [References on a resume in India: should you include them?](https://ekam938179-create.github.io/careerkit/references-on-resume-india.html)
+- [Certifications on a resume: how to list them in India](https://ekam938179-create.github.io/careerkit/certifications-on-resume-india.html)
+- [Achievements in a resume for freshers: what to add and how to write them](https://ekam938179-create.github.io/careerkit/achievements-in-resume-freshers-india.html)
 
 ## Video editing
 - [Video editing service in India: Reels, Shorts, YouTube videos, motion graphics and 3D animations from Rs. 499](https://ekam938179-create.github.io/video-editing/)
